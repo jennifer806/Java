@@ -1,0 +1,93 @@
+/* Fondo general */
+body {
+font-family: Arial, sans-serif;
+background: #f8c0c8; /* Tu color de fondo */
+margin: 0; /* Necesario para que el header pegue al borde */
+padding: 0;
+}
+
+/* 🌟 ESTILOS AÑADIDOS PARA EL ENCABEZADO SUPERIOR 🌟 */
+.main-header {
+    background: #f78ca0; /* Mismo color de tu caja y footer */
+    color: white; 
+    text-align: center; 
+    padding: 25px 0;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); 
+    margin-bottom: 40px; /* Espacio entre el header y el formulario */
+}
+
+.main-header h1 {
+    margin: 0;
+    font-size: 2.5em; 
+}
+
+.main-header p {
+    margin: 5px 0 0 0;
+    font-style: italic;
+    opacity: 0.9;
+    font-size: 1.1em;
+}
+/* ---------------------------------------------------- */
+
+
+/* Caja central */
+.formulario-contenedor {
+background: #f78ca0; /* Tu color de caja */
+color: white;
+max-width: 600px;
+margin: 40px auto; 
+padding: 30px;
+border-radius: 10px;
+}
+/* ... y el resto de tus estilos originales ... */
+.formulario-contenedor h2 {
+ margin-top: 0;
+ font-size: 28px;
+}
+.formulario-contenedor p {
+font-style: italic;
+}
+form {
+display: flex;
+flex-direction: column;
+}
+label {
+margin-top: 15px;
+margin-bottom: 5px;
+font-weight: bold;
+}
+input {
+padding: 12px;
+border: none;
+border-radius: 5px;
+font-size: 16px;
+}
+button {
+margin-top: 20px;
+padding: 12px;
+background: #f8a5b5;
+border: none;
+border-radius: 5px;
+color: white;
+font-size: 18px;
+font-weight: bold;
+cursor: pointer;
+transition: 0.3s;
+}
+button:hover {
+background: #f38191;
+}
+.resultado {
+margin-top: 20px;
+padding: 10px;
+background: white;
+color: #333;
+border-radius: 5px;
+}
+footer {
+background: #f78ca0; /* Tu color de footer */
+color: white;
+text-align: center;
+padding: 10px;
+margin-top: 40px; 
+}
